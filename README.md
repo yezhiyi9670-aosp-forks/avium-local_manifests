@@ -2,7 +2,9 @@
 
 <!-- > 📜 [Changelog](./docs/changelog.md) · [Flashing](./docs/flashing.md) -->
 
-This is the local manifest for my [AviumUI](https://aviumui.org/) for [OnePlus 9R](https://www.oneplus.com/cn/9r/specs) personal build.
+This is the local manifest for my personal build of [AviumUI](https://aviumui.org/) for [OnePlus 9R](https://www.oneplus.com/cn/9r/specs).
+
+The personal fork also contains non-device-specific patches and additions.
 
 ## Fork info
 
@@ -14,6 +16,7 @@ This is the local manifest for my [AviumUI](https://aviumui.org/) for [OnePlus 9
 
 | Version         | Upstream sync date          | Manifest                                               | Snapshot                                               |
 | --------------- | --------------------------- | ------------------------------------------------------ | ------------------------------------------------------ |
+| 16.2.1-20261204 | `2026-12-04 03:00:40+00:00` | [20261204](./local_manifests/roomservice-20261204.xml) | [20261204](./snapshot_manifests/snapshot-20261204.xml) |
 | 16.2.1-20261020 | `2026-10-20 11:43:01+00:00` | [20261013](./local_manifests/roomservice-20261013.xml) | [20261020](./snapshot_manifests/snapshot-20261020.xml) |
 | 16.2.1-20261008 | `2026-10-08 07:08:39+00:00` | [20260930](./local_manifests/roomservice-20260930.xml) | [20261008](./snapshot_manifests/snapshot-20261008.xml) |
 | 16.2.1-20260825 | `2026-08-25 14:36:11+00:00` | [20260816](./local_manifests/roomservice-20260816.xml) | [20260825](./snapshot_manifests/snapshot-20260825.xml) |
@@ -60,8 +63,10 @@ Trying to reproduce these older builds is considered not very feasible since the
 6. Perform `breakfast` and blob extraction steps according to LineageOS build guide. It is recommended to extract blobs from [Neokoni's latest build](https://ota.neokoni.ink/device/lemonades/AviumUI/avium-16) or a personal build published by me.
    - Using stock ROM is not very recommended since the sm8250-common blobs are extracted from various different sources. You need to manually mix different stock ROM packages to obtain a complete dump.
 
-7. Perform `lunch` and `m bacon` according to AviumUI build instructions.
+7. Generate your signing keys (refer to `vendor/lineage-priv/keys/README.md`), or restore from your previous backup. Back up all generated files — each generation will be unique and lost keys will not be recoverable.
+
+8. Perform `lunch` and `m bacon` according to AviumUI build instructions.
    - You may not want to use `-j$(nproc --all)`. Overly high job count may lag other applications or cause OOM.
 
-8. Locate build outputs and flash according to LineageOS build guide and [flashing guide](https://wiki.lineageos.org/devices/lemonades/install/).
+9. Locate build outputs and flash according to LineageOS build guide and [flashing guide](https://wiki.lineageos.org/devices/lemonades/install/).
    - Quick upgrading sequence once installed: `adb reboot sideload-auto-reboot; adb wait-for-sideload && adb sideload lineage_lemonades-ota.zip`.
