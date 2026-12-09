@@ -1,8 +1,8 @@
 # AviumUI for OnePlus 9R personal build
 
-> 📜 [Changelog](./docs/changelog-zh.md) · [Flashing](./docs/flashing.md)
+> 📜 [Changelog](./docs/changelog-zh.md) · [Flashing](./docs/flashing-zh.md)
 
-This is the local manifest for my personal build of [AviumUI](https://aviumui.org/) for [OnePlus 9R](https://www.oneplus.com/cn/9r/specs).
+This is the local manifest for my personal build of [AviumUI](https://aviumui.org/) for [OnePlus 9R](https://www.oneplus.com/cn/9r/specs). It's based on the work of [Neokoni](https://github.com/neokoni?tab=repositories), who also maintained AviumUI for OnePlus 9R, but provided only GMS builds.
 
 The personal fork also contains non-device-specific patches and additions.
 
@@ -10,7 +10,17 @@ The personal fork also contains non-device-specific patches and additions.
 
 - Upstream manifest branch: `avium-16.2`
 - Personally forked projects branch: `avium-16.2-pb`
-- Local manifest: [roomservice.xml](./local_manifests/roomservice-20260816.xml)
+- Personally forked projects A17 branch: `avium-16.2-pb-a17`
+- Local manifests: [Use the latest one here](./local_manifests/)
+
+If you want to browse forked code without downloading the entire source tree, find repository URLs in the latest [local manifest file](./local_manifests/) and browse them on GitHub directly.
+
+## Download prebuilt artifacts
+
+- Build type: Unofficial, Vanilla (non-GMS), userdebug, release-keys (private)
+- Root implementation: None (but userdebug means that you can enable `adb root`)
+
+Download artifacts: [Here, on 123pan](https://1831482260.share.123865.com/123pan/PmU6jv-ygyoH?pwd=op9r#)
 
 ## Published builds info
 
