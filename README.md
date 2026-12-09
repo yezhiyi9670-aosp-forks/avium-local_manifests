@@ -1,6 +1,6 @@
 # AviumUI for OnePlus 9R personal build
 
-<!-- > 📜 [Changelog](./docs/changelog.md) · [Flashing](./docs/flashing.md) -->
+> 📜 [Changelog](./docs/changelog-zh.md) · [Flashing](./docs/flashing.md)
 
 This is the local manifest for my personal build of [AviumUI](https://aviumui.org/) for [OnePlus 9R](https://www.oneplus.com/cn/9r/specs).
 
