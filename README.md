@@ -1,6 +1,6 @@
 # AviumUI for OnePlus 9R personal build
 
-> 📜 [Changelog](./docs/changelog-zh.md) · [Flashing](./docs/flashing-zh.md)
+> 📜 [Modifications](./docs/modifications-zh.md) · [Flashing](./docs/flashing-zh.md)
 
 This is the local manifest for my personal build of [AviumUI](https://aviumui.org/) for [OnePlus 9R](https://www.oneplus.com/cn/9r/specs). It's based on the work of [Neokoni](https://github.com/neokoni?tab=repositories), who also maintained AviumUI for OnePlus 9R, but provided only GMS builds.
 
@@ -26,6 +26,7 @@ Download artifacts: [Here, on 123pan](https://1831482260.share.123865.com/123pan
 
 | Version         | Upstream sync date          | Manifest                                               | Snapshot                                               |
 | --------------- | --------------------------- | ------------------------------------------------------ | ------------------------------------------------------ |
+| 16.2.1-20261214 | `2026-12-14 11:25:14+00:00` | [20261214](./local_manifests/roomservice-20261214.xml) | [20261214](./snapshot_manifests/snapshot-20261214.xml) |
 | 16.2.1-20261204 | `2026-12-04 04:45:02+00:00` | [20261204](./local_manifests/roomservice-20261204.xml) | [20261204](./snapshot_manifests/snapshot-20261204.xml) |
 | 16.2.1-20261020 | `2026-10-20 11:43:01+00:00` | [20261013](./local_manifests/roomservice-20261013.xml) | [20261020](./snapshot_manifests/snapshot-20261020.xml) |
 | 16.2.1-20261008 | `2026-10-08 07:08:39+00:00` | [20260930](./local_manifests/roomservice-20260930.xml) | [20261008](./snapshot_manifests/snapshot-20261008.xml) |

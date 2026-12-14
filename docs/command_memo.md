@@ -52,5 +52,5 @@ Make proprietary blobs archive:
 
 Extract blobs 7z:
 ```bash
-7z x blobs-20260720.7z -o"out/blob_dump"
+7z x blobs-20261214.7z -o"out/blob_dump"
 ```
