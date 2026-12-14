@@ -26,9 +26,9 @@ Download artifacts: [Here, on 123pan](https://1831482260.share.123865.com/123pan
 
 | Version         | Upstream sync date          | Manifest                                               | Snapshot                                               |
 | --------------- | --------------------------- | ------------------------------------------------------ | ------------------------------------------------------ |
-| 16.2.1-20261214 | `2026-12-14 11:25:14+00:00` | [20261214](./local_manifests/roomservice-20261214.xml) | [20261214](./snapshot_manifests/snapshot-20261214.xml) |
-| 16.2.1-20261204 | `2026-12-04 04:45:02+00:00` | [20261204](./local_manifests/roomservice-20261204.xml) | [20261204](./snapshot_manifests/snapshot-20261204.xml) |
-| 16.2.1-20261020 | `2026-10-20 11:43:01+00:00` | [20261013](./local_manifests/roomservice-20261013.xml) | [20261020](./snapshot_manifests/snapshot-20261020.xml) |
+| 16.2.2-20261214 | `2026-12-14 11:25:14+00:00` | [20261214](./local_manifests/roomservice-20261214.xml) | [20261214](./snapshot_manifests/snapshot-20261214.xml) |
+| 16.2.2-20261204 | `2026-12-04 04:45:02+00:00` | [20261204](./local_manifests/roomservice-20261204.xml) | [20261204](./snapshot_manifests/snapshot-20261204.xml) |
+| 16.2.2-20261020 | `2026-10-20 11:43:01+00:00` | [20261013](./local_manifests/roomservice-20261013.xml) | [20261020](./snapshot_manifests/snapshot-20261020.xml) |
 | 16.2.1-20261008 | `2026-10-08 07:08:39+00:00` | [20260930](./local_manifests/roomservice-20260930.xml) | [20261008](./snapshot_manifests/snapshot-20261008.xml) |
 | 16.2.1-20260825 | `2026-08-25 14:36:11+00:00` | [20260816](./local_manifests/roomservice-20260816.xml) | [20260825](./snapshot_manifests/snapshot-20260825.xml) |
 
